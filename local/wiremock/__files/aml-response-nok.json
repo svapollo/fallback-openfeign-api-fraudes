@@ -1,0 +1,17 @@
+{
+  "riskScore": 85,
+  "flags": ["SUSPICIOUS_ACTIVITY", "ADVERSE_MEDIA", "MONEY_LAUNDERING_RISK"],
+  "pep": {
+    "isPep": true,
+    "occurrences": [
+      {
+        "personName": "João Silva Santos",
+        "position": "Former Government Official"
+      },
+      {
+        "personName": "Maria Costa Oliveira",
+        "position": "Political Exposed Person"
+      }
+    ]
+  }
+}

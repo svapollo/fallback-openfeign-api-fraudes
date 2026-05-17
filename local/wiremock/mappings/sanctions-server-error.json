@@ -1,0 +1,21 @@
+{
+  "priority": 2,
+  "request": {
+    "method": "GET",
+    "urlPattern": "/sanctions/companies/.*",
+    "headers": {
+      "x-api-key": {
+        "equalTo": "kyx-secret-123"
+      }
+    }
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "message": "Internal server error (simulated by WireMock)"
+    }
+  }
+}

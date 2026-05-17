@@ -1,0 +1,8 @@
+{
+  "riskScore": 55,
+  "flags": ["UNUSUAL_ACTIVITY", "REGULATORY_ISSUES"],
+  "pep": {
+    "isPep": false,
+    "occurrences": []
+  }
+}

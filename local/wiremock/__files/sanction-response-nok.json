@@ -1,0 +1,10 @@
+{
+  "matches": [
+    {
+      "entity": "12.345.678/0001-88",
+      "list": "OFAC SDN List",
+      "reason": "Financing of Prohibited Entities",
+      "confindenceScore": 0.98
+    }
+  ]
+}

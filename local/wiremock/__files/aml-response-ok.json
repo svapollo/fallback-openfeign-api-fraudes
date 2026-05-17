@@ -1,0 +1,8 @@
+{
+  "riskScore": 25,
+  "flags": ["CLEAN"],
+  "pep": {
+    "isPep": false,
+    "occurrences": []
+  }
+}

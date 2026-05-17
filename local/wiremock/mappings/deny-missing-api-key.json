@@ -1,0 +1,20 @@
+{
+  "priority": 10,
+  "request": {
+    "urlPattern": "/sanctions/.*",
+    "headers": {
+      "x-api-key": {
+        "absent": true
+      }
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "message": "Missing x-api-key"
+    }
+  }
+}
